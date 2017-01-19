@@ -14,4 +14,4 @@ Tämä on harjoitustyön etusivu
 
 * Jani Järvinen
 * Versionumero 0.0.1
-* [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely-info)
+* [Linkki vaatimusmäärittelyyn](https://github.com/K1542/K1542/wiki/Vaatimusm%C3%A4%C3%A4rittely)
