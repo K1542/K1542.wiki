@@ -12,7 +12,6 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* Jani Järvinen
+* Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely-info)
-* [Kissasivu](kissa-info)
