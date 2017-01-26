@@ -46,6 +46,8 @@ Karo Saharinen on tehnyt alustavan palvelun, jolla opinnäytetyön arviointi on 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+![](http://tctc.axstudent.com/images/CrsCat10v2z74006.jpg)
+
 [Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
