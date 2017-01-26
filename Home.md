@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-### XXXX-palvelun vaatimusmäärittely
+### Opinnäytetyön arviointi-palvelun vaatimusmäärittely
 
 
 ![](http://www.stevebromley.com/blog/wp-content/uploads/2010/01/cat-computer.png)
@@ -13,5 +13,5 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Jani Järvinen
-* Versionumero 0.0.1
+* Versionumero 0.0.2 (päivitetty 26.1.2017)
 * [Linkki vaatimusmäärittelyyn](https://github.com/K1542/K1542/wiki/Vaatimusm%C3%A4%C3%A4rittely)
