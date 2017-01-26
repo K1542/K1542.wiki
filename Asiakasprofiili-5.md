@@ -1,5 +1,3 @@
-# Persoona 4
-
 ![](https://img.clipartfest.com/9dc5b62fe423f493429826cd7c13adc8_secretary-with-glasses-icon-secretary-clipart_512-512.png)
 
 ## Persoona
