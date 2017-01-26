@@ -46,7 +46,7 @@ Karo Saharinen on tehnyt alustavan palvelun, jolla opinnäytetyön arviointi on 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-![](http://tctc.axstudent.com/images/CrsCat10v2z74006.jpg)
+![](http://www.motivationmarketing.co.uk/wp-content/uploads/2015/02/new-customer.jpg)
 
 [Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiilit)
 
