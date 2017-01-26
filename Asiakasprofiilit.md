@@ -1,4 +1,4 @@
-![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
+![](http://www.wur.nl/upload_mm/7/c/c/ee050040-ff95-4b6a-8005-d0089348ba13_student_studeren_bieb_bibliotheek_lezen_640x430_350e4bdf_640x430.jpg)
 
   * Olli Opiskelija
   * Olli on 23 vuotias tradenomi-opiskelija. 
