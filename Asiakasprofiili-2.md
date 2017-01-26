@@ -1,6 +1,6 @@
 # Persoona 2
 
-![](http://www.tuetk.com/1-IMG_6921.JPG)
+![](https://img.clipartfest.com/437e077ab8aa44882bba20fcf36aa383_man-clip-art-cartoon-clipart-white-man-man-clipart_800-560.png)
 
 ## Persoona
 
