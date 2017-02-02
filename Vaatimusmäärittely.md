@@ -36,7 +36,7 @@ Parannetaan opinnäytetyön arviointijärjestelmää.
 
 ## Asiakastarina
 
-Karo Saharinen on tehnyt alustavan palvelun, jolla opinnäytetyön arviointi on tarkoitus digitalisoida. Palvelu ei kuitenkaan ole vielä valmis käytettäväksi.
+Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäytetyön aiheen koulutusvastaavalla, josta asia lähtee rullaamaan eteenpäin tai takaisin suunnittelupöydälle.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
@@ -60,9 +60,7 @@ Karo Saharinen on tehnyt alustavan palvelun, jolla opinnäytetyön arviointi on 
 
 ## Asiakaspolku (Customer Journey)
 
-Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäytetyön aiheen koulutusvastaavalla, josta asia lähtee rullaamaan eteenpäin tai takaisin suunnittelupöydälle.
-
-![](https://github.com/K1542/K1542/blob/master/Asiakaspolku.png)
+![](https://github.com/K1542/K1542/blob/master/Asiakaspolku3.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
