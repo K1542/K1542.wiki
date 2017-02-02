@@ -60,7 +60,7 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 
 ## Asiakaspolku (Customer Journey)
 
-![](https://github.com/K1542/K1542/blob/master/Asiakaspolku3.png)
+![](https://github.com/K1542/K1542/blob/master/Untitled%20Diagram.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
