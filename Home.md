@@ -13,5 +13,5 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Jani Järvinen
-* Versionumero 0.0.2 (päivitetty 26.1.2017)
+* Versionumero 0.0.3 (päivitetty 2.2.2017)
 * [Linkki vaatimusmäärittelyyn](https://github.com/K1542/K1542/wiki/Vaatimusm%C3%A4%C3%A4rittely)
