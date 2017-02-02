@@ -44,6 +44,14 @@ Karo Saharinen on tehnyt alustavan palvelun, jolla opinnäytetyön arviointi on 
 
 [Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiilit)
 
+[Asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-2)
+
+[Opettaja-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-3)
+
+[Yrittäjäasiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-4)
+
+[Sihteeriasiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-5)
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 ----------------------------
