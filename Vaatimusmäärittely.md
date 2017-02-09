@@ -42,7 +42,7 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 
 ![](http://www.motivationmarketing.co.uk/wp-content/uploads/2015/02/new-customer.jpg)
 
-[Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiilit)
+[Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-1)
 
 [Asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-2)
 
