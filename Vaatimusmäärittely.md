@@ -56,7 +56,7 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 
 ----------------------------
 
-![](https://github.com/K1542/K1542/blob/master/Stakeholder.png)
+![](https://github.com/K1542/K1542/blob/master/sidosryhmakartta.png)
 
 ## Asiakaspolku (Customer Journey)
 
