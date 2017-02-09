@@ -77,7 +77,7 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 ## Yleiset käyttötapaukset (General Use Cases)
 
 -----------------------------------
-
+![](https://github.com/K1542/K1542/blob/master/Use%20case%201.png)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
