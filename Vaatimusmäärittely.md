@@ -143,7 +143,7 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 
 ## Palvelu MockUp-prototyyppi
 
-------------------------------
+##[Prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF84WFVwVG80U0drSXNBM0oyd0xRdjFkcHB1ZWF1OW1scg==)
 
 
 
