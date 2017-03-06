@@ -91,8 +91,8 @@ Opettaja saa ilmoituksen palvelusta, että opiskelija on päivittänyt opinnäyt
 |:-:|:-:|:-:|:-:|
 | REQ001 | Sähköposti-ilmoitukset | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Opettajalle sisäänkirjauduttua päivitetyt tiedostot | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Tiedoston poisto | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Tiedostoa poistettaessa varmistus | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
