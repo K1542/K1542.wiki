@@ -26,12 +26,12 @@ Parannetaan opinnäytetyön arviointijärjestelmää.
 
 ### Vaatimusmäärittelytyön tilaaja
 
---------------------------------
+Koulutusvastaava Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
 
-----------------------
-
+Opiskelija Jani Järvinen.
+  
 ## Asiakastarina
 
 Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäytetyön aiheen koulutusvastaavalla, josta asia lähtee rullaamaan eteenpäin tai takaisin suunnittelupöydälle.
