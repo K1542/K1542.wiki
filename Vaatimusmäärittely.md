@@ -89,8 +89,8 @@ Opettaja saa ilmoituksen palvelusta, että opiskelija on päivittänyt opinnäyt
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Sähköposti-ilmoitukset | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Opettajalle sisäänkirjauduttua päivitetyt tiedostot | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
