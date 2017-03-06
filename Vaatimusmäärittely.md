@@ -4,7 +4,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
+* [Asiakastarina](https://github.com/K1542/K1542/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
