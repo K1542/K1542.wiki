@@ -66,7 +66,7 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
----------------------------- 
+Palvelun on oltava helppokäyttöinen ja näkörajoitteisille toimiva.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -78,10 +78,11 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
------------------------------------
+Opiskelija tekee opinnäytetyötä, uploadaa päivitettyä versiota nettiin josta ohjaava opettaja käy antamassa väliarvioita.
+
 ![](https://github.com/K1542/K1542/blob/master/Use%20case%201.png)
 
-
+Opettaja saa ilmoituksen palvelusta, että opiskelija on päivittänyt opinnäytetyötä. Opettaja kirjautuu palveluun, näkee uudet tiedostot joita ei ole arvioinut, aukaisee tiedoston ja arvioi sen.
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 -------------------------
