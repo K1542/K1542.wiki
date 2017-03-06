@@ -39,19 +39,19 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
-[Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Olli-Opiskelija)  
+[Opiskelija](https://github.com/K1542/K1542/wiki/Olli-Opiskelija)  
 ####Opiskelija, pääasiallinen asiakas. On alkamassa tekemään opinnäytetyötä.
 
-[Asiakas](https://github.com/K1542/K1542/wiki/Ville-Hermanni)  
+[Koulutusvastaava](https://github.com/K1542/K1542/wiki/Ville-Hermanni)  
 ####Koulutusvastaava, palvelun käyttäjä, odottaa innolla uutta järjestelmää.
 
-[Opettaja-asiakas](https://github.com/K1542/K1542/wiki/Onni-Opettaja)  
+[Opettaja](https://github.com/K1542/K1542/wiki/Onni-Opettaja)  
 ####Opettaja, asiakas jonka työ helpottuu uuden järjestelmän myötä.
 
-[Yrittäjäasiakas](https://github.com/K1542/K1542/wiki/Peter-Vesterbacka)  
+[Yrittäjä](https://github.com/K1542/K1542/wiki/Peter-Vesterbacka)  
 ####Yrittäjä, ei malta odottaa että pääsee lukemaan opiskelijoiden opinnäytetöitä ja nauramaan niille.
 
-[Sihteeriasiakas](https://github.com/K1542/K1542/wiki/Heli-Pouttu)  
+[Opettaja](https://github.com/K1542/K1542/wiki/Heli-Pouttu)  
 ####Opettaja, toimii toisena ohjaajana opinnäytetöille.
 
 ## Sidosryhmäkuva (Stakeholder map)
