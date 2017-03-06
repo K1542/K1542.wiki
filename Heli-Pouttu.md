@@ -3,7 +3,7 @@
 ## Persoona
 
   * Heli Pouttu.
-  * Heli on 60-vuotias opintosihteeri JAMKissa. Hän odottaa malttamattomana eläkepäiviä, koska on työskennellyt JAMKissa jo 40 vuotta. Hän ei enää näe kunnolla ja kirjoittaminen onnistuu hitaasti. Hän ei osaa käyttää älypuhelinta.
+  * Heli on 50-vuotias opettaja JAMKissa. Hän toimii pääasiassa toisena ohjaajana opinnäytetöiden kanssa, koska on tarpeeksi kiireinen muiden töiden parissa. Värisokea.
 
 ### Ryhmä/segmentti:
 
