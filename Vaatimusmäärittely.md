@@ -41,7 +41,8 @@ Opiskelija aloittaa opinnäytetyön suunnittelun. Hän hyväksyttää opinnäyte
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
-[Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-1)
+[Opiskelija-asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-1)  
+####Opiskelija, pääasiallinen asiakas. On alkamassa tekemään opinnäytetyötä.
 
 [Asiakas](https://github.com/K1542/K1542/wiki/Asiakasprofiili-2)
 
