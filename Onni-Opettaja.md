@@ -2,7 +2,7 @@
 
   * Onni Opettaja
   * Onni on 34-vuotias opettaja JAMKissa. 
-  * Hän on opettanut ohjelmointia 5 vuotta. Onni harrastaa tieteiskirjallisuuden lukemista. Onnilla on vaimo, mutta ei lapsia. Hän purkaa turhaituneisuuttaan vittuilemalla oppilaille.
+  * Hän on opettanut ohjelmointia 5 vuotta. Onni harrastaa tieteiskirjallisuuden lukemista. Onnilla on vaimo, mutta ei lapsia.
 
 
 ### Ryhmä/segmentti:
